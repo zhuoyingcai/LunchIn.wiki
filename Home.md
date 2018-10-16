@@ -6,9 +6,9 @@ LunchIn is a web application that helps people pick out a lunch option for the d
 
 ### Roles
 - Gerry Xu (Customer)
-- Zhuoying Cai (Tracker)
+- Zhuoying Cai (Tracker, Presenter)
 - Chieh-Huang Chen (Designer)
 - Seng Fung Mun (Continuous Integrator/ Deployment)
 - Evan Vasquez (Code Reviewer)
 - Luis Bueno (Documenter)
-- Unassigned Roles (Presenter and Unit Tester)
+- Unassigned Roles (Unit Tester)
