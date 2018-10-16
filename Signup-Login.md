@@ -1,9 +1,9 @@
-# SignUp/Login
+# Sign-Up/Login
 
 ###  Login Description
-Users are greeted with a login screen on the homepage where they must provide their e-mail and password in order to access their personal account. If the user does not have an account, they are able to click on the signup button to create an account. After a successful login, the user is able to utilize the features of the website.
+Users are greeted with a login screen on the homepage where they must provide their e-mail and password in order to access their personal account. If the user does not have an account, they are able to click on the "Sign-Up" button to create an account. After a successful login, the user is able to utilize the features of the website.
 
-### Signup Description
-After the user clicks on the signup button, they will be redirected to a new page where they must enter their full name, full address, e-mail address, and a password for their account. If the e-mail is badly formatted, as in the @any_email.com is missing, it will throw an error message to the screen. If the password the user entered is not at least six characters, it will also throw an error message to the screen. 
+### Sign-Up Description
+After the user clicks on the "Sign-Up" button, they will be redirected to a new page where they must enter their full name, full address, e-mail address, and a password for their account. If the e-mail is badly formatted, as in the @any_email.com is missing, it will throw an error message to the screen. If the password the user entered is not at least six characters, it will also throw an error message to the screen. 
 
 The users account is created after a successful sign up, and they will be automatically logged into their account page. 
