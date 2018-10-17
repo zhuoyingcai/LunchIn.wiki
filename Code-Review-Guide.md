@@ -1,6 +1,6 @@
 # Code Review Guide
 
-This is the standard guide to reviewing your colleague code submission. 
+This is the standard guide for reviewing your colleagues code submission. 
 
 ## Merge Request
 To prevent taking too much time on code reviews, i will require all merge request to be made during the hours of 11 - 3pm so that code reviewers can have ample time to review/merge your code.
