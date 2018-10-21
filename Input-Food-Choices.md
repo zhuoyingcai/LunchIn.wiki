@@ -8,4 +8,4 @@ Also, the inputs' button will be enabled after input is provided.
 
 ### Generate Random Food 
 
-User can click the button to generate food randomly from the user's list. A random food will be generated and display on the page. 
+After the food list has received the inputs from the user, a button to generate random food will be displayed. A random food will be generated and display on the page when the user click the button.  
