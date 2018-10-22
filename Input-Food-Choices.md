@@ -1,11 +1,12 @@
 # Input Food Choices
 
-### Input Food Descriptions
+## Input Food Descriptions
 
-After users login to the application, they will be redirect to the application home page.
-User can provide the name of the food. Each inputs will be created as one row under the inputs' button.
-Also, the inputs' button will be enabled after input is provided.
+After the user logs in to the application, they will be redirected to the application home page. The user can provide the names of each food they like to eat. Each input will be created as one row under the input button showing your list of added foods. 
 
-### Generate Random Food 
+## Generate Random Food 
 
-After the food list has received the inputs from the user, a button to generate random food will be displayed. A random food will be generated and display on the page when the user click the button.  
+After the food list has received the inputs from the user, a button to generate a random food will be displayed. A random food will be generated from your list of inputs and will be displayed below all your food choices. This will be the food LunchIn has chosen for you to eat.
+
+### Fixed Bugs: 
+- Could not delete the first letter entered in the "input food choices" box.
