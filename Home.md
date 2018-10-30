@@ -2,7 +2,7 @@
 
 ## What is LunchIn?
 
-LunchIn is a web application that helps people pick out a lunch option for the day, that way it will prevent people from wrestling with the idea of having to decide what to eat for lunch.
+LunchIn is a web application that helps people pick out a lunch option for the day, that way it will prevent people from wrestling with the idea of having to decide what or where to eat for lunch.
 
 ### Roles
 - Gerry Xu (Customer)
