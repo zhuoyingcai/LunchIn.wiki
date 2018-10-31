@@ -1,3 +1,5 @@
+# User Stories
+
 1.	As a regular user, I want to be able to create my own personal account and password so that my personal information such as my name, password, email and current home address and my list of favorite foods are stored into my account.
 
 2.	As a regular user, I want to be able to login using my email and password so that I can view my personal information and my list of favorite foods.
