@@ -3,8 +3,10 @@ So you're interested in contributing to Lunchin? Well you're in the right place!
 
 ## Skills to Know
 In order to work on this project, it would be useful to know everything that goes into creating this application. Our web application utilizes the following:
-* {Designer please fill in all bullet points}
-
+* Firebase
+* Express.js
+* React.js
+* Node.js
 ## Team Communication
 All team members communicate on slack. Here is the link to our slack channel: {insert link here}. It is easy to communicate in our group as everyone is friendly and works well with each other. Here you can ask questions, and state any updates you have made. Our team tends to respond quite frequently.
 
