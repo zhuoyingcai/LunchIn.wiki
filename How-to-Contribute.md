@@ -35,12 +35,10 @@ npm i
 ``` 
 This will install all of the dependencies needed to make LunchIn work. To look at all of the tests created in the project, please refer to the "Creating Tests" section under "Our Workflow."
 
-Being apart of the team grants you access to the "app-env" file. This file should be placed in the root directory of the cloned project. In order to get our API keys to work, make sure you run:
-```
-source app-env
-```
+Being apart of the team grants you access to the ".env" file. This file should be placed in the root directory of the cloned project in order to get all the API keys to work locally.
+
 ### Running the Application
-Once everything is installed and you've sourced app-env, you can start LunchIn by running:
+Once everything is installed, you can start LunchIn by running:
 ```
 npm start
 ```
