@@ -17,12 +17,6 @@ You should set up tests to make sure everything works properly in your code. If 
 ```
 npm test
 ```
-If you get some sort of "Permission Denied" error, the following should fix the issue starting from the root directory of the project:
-```
-cd test
-chmod u+x mocha_tests.sh
-npm test
-```
 You should see all of the created tests passing including yours. 
 ### Pull Requests
 When you finished your code, you can create a pull request. A code review will be conducted by someone in the group as via this guide: <https://github.com/CSC59939/LunchIn/wiki/Code-Review-Guide>. Your build must also pass the conducted tests done by TravisCI. Once everything is in order, the pull request will be accepted and merged into production. In the event that your code review/build fails, please work on what needs to be updated and try again.
@@ -40,6 +34,6 @@ Being apart of the team grants you access to the ".env" file. This file should b
 ### Running the Application
 Once everything is installed, you can start LunchIn by running:
 ```
-npm start
+npm run-script dev
 ```
 This should open a new tab on your default browser window with the LunchIn application loading onto it. You are now able to utilize the application locally on your machine. You could now see how the website works, or test your changes
