@@ -1,0 +1,38 @@
+# Continuous Integration and Continuous Delivery Process
+
+## **Guidelines**
+
+### Purpose of CI / CD 
+A development practice that requires developers to integrate code into a shared repository several times a day. Each check-in is then verified by an automated build, allowing us to detect problems early. By integrating regularly, you can detect errors quickly, and locate them more easily.
+
+
+### The practices
+* Maintain a single source repository
+* Automate the build
+* Make your build self-testing
+* Every commit should build on an integration machine
+* Keep the build fast
+* Test in a clone of the production environment
+* Make it easy for anyone to get the latest executable version
+* Everyone can see what’s happening 
+* Automate deployment
+
+### How to do it
+* Developers check out code into their private work spaces
+* When done, commit the changes to the repository
+* The CI server monitors the repository and checks out changes when they occur
+* The CI server builds the system and runs unit and integration tests
+* The CI server goes through different stage in different environment.
+* The CI server informs the team of the successful build
+* If the build or tests fail, the CI server alerts the team
+* The team fixes the issue at the earliest opportunity
+* Continue to continually integrate and test throughout the project
+
+### Team responsibilities
+* Check in frequently
+* Don’t check in broken code
+* Don’t check in untested code
+* Don’t check in when the build is broken
+* Don’t go home after checking in until the system builds
+
+### First Iteration
