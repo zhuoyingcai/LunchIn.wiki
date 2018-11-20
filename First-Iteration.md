@@ -11,4 +11,4 @@ Worked on, but didn't make first iteration:
 
 Tools Setup
 * Setup Travis CI, branches are tested before it's merged
-* Deploy to Firebase Hosting, but Yelp's review was't showing up due to Firebase Functions requires to pay.
+
