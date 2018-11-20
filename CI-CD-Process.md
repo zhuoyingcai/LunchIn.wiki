@@ -1,4 +1,4 @@
-# Continuous Integration and Continuous Delivery Process
+# Continuous Integration and Continuous Deployment Process
 
 ## CI Server
 Travis CI is our default CI server. It easily sync LunchIn project in GitHub with Travis CI and run against your tests whenever change occurs in any branches and pull request.
