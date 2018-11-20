@@ -56,6 +56,5 @@ A development practice that requires developers to integrate code into a shared 
 * Don’t go home after checking in until the system builds
 
 **Reference**
-
-https://www.thoughtworks.com/continuous-integration
+https://www.thoughtworks.com/continuous-integration \n
 https://travis-ci.org/
