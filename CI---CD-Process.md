@@ -3,6 +3,23 @@
 ## Our CI Server
 Travis CI is our default CI server. It easily sync LunchIn project in GitHub with Travis CI and run against your tests whenever change occurs in any branches and pull request.
 
+## Process
+
+### Branch Build Flow
+1) Developer push his/her code to Github
+2) Github triggers Travis CI to build 
+3) After build is finished regardless of passing or failing, it will send our an notification to correspond developer.
+
+### Pull Request Build Flow
+1) A pull request is created.
+2) GitHub tells Travis CI the build is mergeable
+3) Travis CI build the pull request.
+4) Travis CI updates the PR that it passed.
+5) Developers review the pull request, merge in the PR goodness.
+6) Github triggers another request to build. 
+7) After successful, it deploys to Heroku.
+8) Hooray!!!, new feature has deployed to production.
+ 
 ## **First Iteration**
 
 ## Guidelines
