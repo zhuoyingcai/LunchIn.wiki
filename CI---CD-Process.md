@@ -1,6 +1,8 @@
 # Continuous Integration and Continuous Delivery Process
 
-## **Guidelines**
+## **First Iteration**
+
+## Guidelines
 
 ### Purpose of CI / CD 
 A development practice that requires developers to integrate code into a shared repository several times a day. Each check-in is then verified by an automated build, allowing us to detect problems early. By integrating regularly, you can detect errors quickly, and locate them more easily.
@@ -35,4 +37,4 @@ A development practice that requires developers to integrate code into a shared 
 * Don’t check in when the build is broken
 * Don’t go home after checking in until the system builds
 
-### First Iteration
+Reference: https://www.thoughtworks.com/continuous-integration
