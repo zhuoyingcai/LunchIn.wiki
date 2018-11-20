@@ -16,8 +16,8 @@ Travis CI is our default CI server. It easily sync LunchIn project in GitHub wit
 3) Travis CI build the pull request.
 4) Travis CI updates the PR that it passed.
 5) Developers review the pull request, merge in the PR goodness.
-6) Github triggers another request to build. 
-7) After successful, it deploys to Heroku.
+6) Github triggers another request to build master. 
+7) After successful, it deploys master branch to Heroku.
 8) Hooray!!!, new feature has deployed to production.
 
 ## Guidelines
