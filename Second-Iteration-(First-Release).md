@@ -8,3 +8,4 @@ The second iteration as well as the first release of LunchIn was finished on the
 
 Worked on, but didn't make second iteration:
 - Yelps API wouldn't work on deployed site. (Issue has since been fixed)
+- Deploy to Firebase Hosting, but Yelp's review was't showing up due to Firebase Functions requires to pay.
