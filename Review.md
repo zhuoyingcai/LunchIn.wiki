@@ -2,5 +2,5 @@
 
 ## Review Description
 
-All the reviews that are posted on the websites comes from Yelp API. The website sends the food and the location to the backend where it fetches the data from Yelp Fusion. This same data then gets sent back to the frontend and displays it as a list.
+Reviews are generated from Yelp API by sending the ID of the business that the user selects on the website. The website sends this ID to the server where it consumes an API request from Yelp. It then outputs a list of reviews underneath the business that was selected on the website.
 
