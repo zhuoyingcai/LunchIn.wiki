@@ -2,11 +2,16 @@
 So you're interested in contributing to Lunchin? Well you're in the right place! This guide will hopefully help anyone who wants to contribute feel right at home.
 
 ## Skills to Know
-In order to work on this project, it would be useful to know everything that goes into creating this application. Our web application utilizes the following:
-* Firebase
-* Express.js
-* React.js
-* Node.js
+In order to work on this project, it would be useful to know everything that goes into creating this application. Our web application utilizes the following libraries and frameworks:
+### Firebase
+We use Firebase to store user information on our website. Firebase is directly connected to our website which allows us to process queries faster.
+### Express.js
+We use Express.js for consuming APIs from Yelp Fusion. We retrieve ratings and reviews of businesses from this API.
+### React.js
+Our website is built on React.js where we map out all of our functionalities on the website.
+### Node.js
+Node.js is used to get our website up and running both locally and in production.
+
 ## Team Communication
 All team members communicate on slack. Here is the link to our slack channel: {insert link here}. It is easy to communicate in our group as everyone is friendly and works well with each other. Here you can ask questions, and state any updates you have made. Our team tends to respond quite frequently.
 
