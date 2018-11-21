@@ -3,5 +3,7 @@ Track hours for each pull request that you are responsible for and describe what
 
 ### Tracking Template
 Hours: xx
+<br>
 Completed issue: #x (Refer to issue that you were working on if apply)
+<br>
 Description: ...
