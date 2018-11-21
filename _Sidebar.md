@@ -1,4 +1,4 @@
-## LunchIn Wiki
+# LunchIn Wiki
 [Home Page](https://github.com/CSC59939/LunchIn/wiki)
 
 ## Features
