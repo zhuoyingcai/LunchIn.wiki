@@ -1,6 +1,4 @@
-# LunchIn Wiki
-[Home Page](https://github.com/CSC59939/LunchIn/wiki)
-
+# [LunchIn Wiki](https://github.com/CSC59939/LunchIn/wiki)
 ## Features
 1. [Signup Login](https://github.com/CSC59939/LunchIn/wiki/Signup-Login)
 2. [User Profile](https://github.com/CSC59939/LunchIn/wiki/User-Profile)
