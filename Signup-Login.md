@@ -9,3 +9,6 @@ After the user clicks on the "Sign-Up" button, they will be redirected to a new 
 The users account is created after a successful sign up, and they will be automatically logged into their account page. 
 
 **After the recent update to the signup page, those who already have an account can click "Already have an account, sign-in here!" on the signup page and it will redirect the user back to the login page where the user can login. The signup page now also signup the user with one click on the "sign-up" button after the user enter in their credentials such as their name, full address, email and password.**
+
+### Fixed Bugs:
+- Validate address before user can successfully sign up for an account.
