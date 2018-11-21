@@ -15,6 +15,7 @@
 
 ## Other
 1. [How to Contribute](https://github.com/CSC59939/LunchIn/wiki/How-to-Contribute)
-2. [Code Review Guide](https://github.com/CSC59939/LunchIn/wiki/Code-Review-Guide)
-3. [User Stories](https://github.com/CSC59939/LunchIn/wiki/User-Stories)
-4. [CI/CD Process](https://github.com/CSC59939/LunchIn/wiki/CI-CD-Process)
+2. [Resolved User Issues](https://github.com/CSC59939/LunchIn/wiki/Resolved-User-Issues)
+3. [Code Review Guide](https://github.com/CSC59939/LunchIn/wiki/Code-Review-Guide)
+4. [User Stories](https://github.com/CSC59939/LunchIn/wiki/User-Stories)
+5. [CI/CD Process](https://github.com/CSC59939/LunchIn/wiki/CI-CD-Process)
