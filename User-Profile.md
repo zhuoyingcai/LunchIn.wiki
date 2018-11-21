@@ -13,4 +13,7 @@ A user can click on the change email section where they can change their email a
 A user can click on the change password section where they can change their password. In order for the user to change their password, they must enter in their current password that they used to login and their new password that they would like to change to. They can then click on "change password" button and checks if the user enters the correct current password, if the current password is incorrect, it throws an error and prompt the user to re-enter their current password and new password.
 <br>
 <br>
-**Fixed an issue where the current password and the new password has the same id label**
+### Fixed Bugs:
+- Fixed an issue where the current password and the new password has the same id label
+- Fixed mirror text issue that "Address update successfully!" message shows up when user successfully change address instead of "Email update successfully!"
+- Validate address before user can successfully change it for an account.
