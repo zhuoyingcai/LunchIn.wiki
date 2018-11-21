@@ -1,5 +1,5 @@
 # Tracking Guide
-Track hours for each pull request that you are responsible for and describe what you have done for that specific pull request.
+Track hours and describe what you have done under the pull request that you are responsible for.
 
 ### Tracking Template
 Hours: xx
