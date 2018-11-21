@@ -1,4 +1,7 @@
-# [LunchIn Wiki](https://github.com/CSC59939/LunchIn/wiki)
+<h1 align="center">
+  <a href="https://github.com/CSC59939/LunchIn/wiki">LunchIn Wiki</a>
+</h1>
+
 ## Features
 1. [Signup Login](https://github.com/CSC59939/LunchIn/wiki/Signup-Login)
 2. [User Profile](https://github.com/CSC59939/LunchIn/wiki/User-Profile)
