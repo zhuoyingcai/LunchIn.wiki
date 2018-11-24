@@ -20,6 +20,7 @@
 3. [Code Review Guide](https://github.com/CSC59939/LunchIn/wiki/Code-Review-Guide)
 4. [Tracking Guide](https://github.com/CSC59939/LunchIn/wiki/Tracking-Guide)
 5. [CI/CD Process](https://github.com/CSC59939/LunchIn/wiki/CI-CD-Process)
+6. [Unit Testing Guide](https://github.com/CSC59939/LunchIn/wiki/Unit-Testing-Guide)
 
 ## Other
 1. [User Stories](https://github.com/CSC59939/LunchIn/wiki/User-Stories)
