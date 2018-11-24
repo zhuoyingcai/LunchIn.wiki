@@ -12,6 +12,9 @@ Our website is built on React.js where we map out all of our functionalities on 
 ### Node.js
 Node.js is used to get our website up and running both locally and in production.
 
+## Design
+This project is split into multiple parts, the backend and the frontend. Our backend serves APIs to the frontend. We directly connected our Firebase to React.js for user authentication. When running our application locally, the back-end and front-end runs on the local machine concurrently. However, in production, the back-end serves the front-end as static files to our clients.
+
 ## Team Communication
 All team members communicate on slack. Here is the link to our slack channel: {insert link here}. It is easy to communicate in our group as everyone is friendly and works well with each other. Here you can ask questions, and state any updates you have made. Our team tends to respond quite frequently.
 
