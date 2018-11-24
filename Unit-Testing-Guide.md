@@ -10,6 +10,7 @@ There are several ways to conduct unit tests our application:
 ## Reminders
 * Remember to test all the scenarios for each individual component/functionalities including edge cases. (e.g. Not passing a value into the function versus passing a value into the function)
 * Remember to describe each cases as brief and concise as possible.
+* If there's a bug on the application, write out the unit tests first to ensure that everything should work as expected before writing out the code.
 
 ## Back-end Testing Guidelines
 * All the unit tests are stored in the `/test` directory located inside the `/server` directory.
