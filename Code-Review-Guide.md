@@ -4,12 +4,12 @@ This is the standard guide for reviewing your colleagues code submission.
 
 ## Schedule for Code Reviews
 * **Monday** - Evan & Chieh
-* **Tuesday** - Joy & Luis
+* **Tuesday** - Joy & Seng
 * **Wednesday** - Seng & Evan 
 * **Thursday** - Gerry & Luis
 * **Friday** - Chieh & Joy
 * **Saturday** - Luis & Gerry
-* **Sunday** - Seng & Random. 
+* **Sunday** - 2 Randomly Selected members. 
 
 ## Merge Request
 * To prevent taking too much time on code reviews, All merge request to be made during the hours of 11am - 9pm so that code reviewers can have ample time to review/merge your code.
