@@ -25,9 +25,9 @@ There are several ways to conduct unit tests our application:
 
 ### Making Unit Tests for Firebase Interaction
 Our methods mostly contain asynchronous methods calling Firebase for data and authentication. Unit tests for Firebase involves making mock tests. In the following example, this is the best approach to test Firebase:
-https://github.com/CSC59939/LunchIn/blob/7cc49f6381a15d5773941996fd9163ab29bb51b8/client/src/Home/Signup/Signup.test.js#L121-L138
-The test uses async/await to wait for asynchronous methods. Whenever we test an asynchronous method, the await keyword should be called.
-We set up a spy on the firebase to record every actions we take for the unit tests. Please remember to call `mockRestore` to restore the firebase to the original state.
+https://github.com/CSC59939/LunchIn/blob/7cc49f6381a15d5773941996fd9163ab29bb51b8/client/src/Home/Signup/Signup.test.js#L121-L138 <br>
+The test uses async/await to wait for asynchronous methods. Whenever we test an asynchronous method, the await keyword should be called. <br>
+We set up a spy on the Firebase to record every actions we take for the unit tests. Please remember to call `const spy = jest.spyOn(firebase, 'auth');` when testing the authentication interface provided by Firebase and call `spy.mockRestore()` to restore the Firebase back to the original state.
 
 
 
