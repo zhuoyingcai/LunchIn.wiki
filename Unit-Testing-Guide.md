@@ -23,5 +23,11 @@ There are several ways to conduct unit tests our application:
 * Each component should have a snapshot of different scenarios using Enzyme's [Shallow](https://airbnb.io/enzyme/) component.
 * Here's a great read to learn more about unit testing in [Jest/Enzyme](https://wanago.io/2018/09/10/javascript-testing-tutorial-part-three-testing-props-the-mount-function-and-snapshot-tests/)
 
+### Making Unit Tests for Firebase Interaction
+Our methods mostly contain asynchronous methods calling Firebase for data and authentication. Unit tests for Firebase involves making mock tests. In the following example, this is the best approach to test Firebase:
+https://github.com/CSC59939/LunchIn/blob/7cc49f6381a15d5773941996fd9163ab29bb51b8/client/src/Home/Signup/Signup.test.js#L121-L138
+The test uses async/await to wait for asynchronous methods. Whenever we test an asynchronous method, the await keyword should be called.
+We set up a spy on the firebase to record every actions we take for the unit tests. Please remember to call `mockRestore` to restore the firebase to the original state.
+
 
 
