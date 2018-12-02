@@ -1,4 +1,4 @@
-The first iteration of LunchIn was finished on the 24th of October 2018, and it included the following features:
+The first iteration for the first release of LunchIn was finished on the 24th of October 2018, and it included the following features:
 * Sign Up for a new account where you input your name, email, and address.
 * Sign In for current account users.
 * Sign Out, which logged a user out.
