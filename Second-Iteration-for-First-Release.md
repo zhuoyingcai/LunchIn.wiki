@@ -1,4 +1,4 @@
-The second iteration as well as the first release of LunchIn was finished on the 7th of November 2018, and it included the following features:
+The second iteration for the first release of LunchIn was finished on the 7th of November 2018. The first release as of this iteration was completed and it included the following features:
 - A profile that allowed you to change your email, address, and/or password.
 - Google Maps API made it into the project from the first iteration and was improved since then to be more accurate (although with one known bug where map generation didn't work the first time - is now fixed).
 - Can now select the specific food you want to eat in case you don't want to randomly generate one.
