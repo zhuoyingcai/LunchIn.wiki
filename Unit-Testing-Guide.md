@@ -25,7 +25,43 @@ There are several ways to conduct unit tests our application:
 
 ### Making Unit Tests for Firebase Interaction
 Our methods mostly contain asynchronous methods calling Firebase for data and authentication. Unit tests for Firebase involves making mock tests. In the following example, this is the best approach to test Firebase:
-https://github.com/CSC59939/LunchIn/blob/7cc49f6381a15d5773941996fd9163ab29bb51b8/client/src/Home/Signup/Signup.test.js#L121-L138 <br>
+```
+  describe("the firebase when signing up", () => {
+    // Use async to indicate that this test is testing asynchronous functions.
+    it("successfully signs up", async (done) => {
+      // Create a spy to record all the actions related to the function (in this example it's Firebase's authentication functions) 
+      const spy = jest.spyOn(firebase, 'auth');
+      const SignupInstance = shallow(
+        <Signup />
+      );
+      // Create an instance of this component
+      const instance = SignupInstance.instance();
+      // Setting states of this component.
+      instance.setState({
+        name: "Test",
+        email: "testing@testing.com",
+        address: "20 W 34th St, New York, NY 10001",
+        password: "password"
+      });
+      // Use await to wait for the asynchronous function to finish executing.
+      const valid = await instance.createUser();
+      // Since the spy records all the actions in firebase, it can detect if it has been called or not.
+      expect(spy).toHaveBeenCalled();
+      const hello = await firebase
+        .database()
+        .ref()
+        .child("users")
+        .orderByChild("name")
+        .equalTo("Test")
+        .on("value", function(snapshot) {
+          expect(snapshot.exists());
+        });
+      // Finally, remember to revert Firebase back to the original state and tell the test that it is done testing.
+      spy.mockRestore();
+      done();
+    });
+```
+[Reference](https://github.com/CSC59939/LunchIn/blob/ac3ec71c8eb12d1e60412eed4e54e5418443c927/client/src/Home/Signup/Signup.test.js#L94-L138) <br>
 The test uses async/await to wait for asynchronous methods. Whenever we test an asynchronous method, the await keyword should be called. <br>
 We set up a spy on the Firebase to record every actions we take for the unit tests. Please remember to call `const spy = jest.spyOn(firebase, 'auth');` when testing the authentication interface provided by Firebase and call `spy.mockRestore()` to restore the Firebase back to the original state.
 
