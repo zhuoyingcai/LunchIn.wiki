@@ -14,6 +14,7 @@
 ## Iterations and Releases
 1. [First Release (1st Iteration)](https://github.com/CSC59939/LunchIn/wiki/First-Iteration-for-First-Release)
 2. [First Release (2nd Iteration)](https://github.com/CSC59939/LunchIn/wiki/Second-Iteration-for-First-Release)
+3. [Second Release (1st Iteration)](https://github.com/CSC59939/LunchIn/wiki/First-Iteration-for-Second-Release)
 
 ## Guides
 1. [How to Contribute](https://github.com/CSC59939/LunchIn/wiki/How-to-Contribute)
