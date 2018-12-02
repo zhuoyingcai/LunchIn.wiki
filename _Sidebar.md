@@ -9,6 +9,7 @@
 4. [Display Restaurants on Map](https://github.com/CSC59939/LunchIn/wiki/Display-Restaurants-on-Map)
 5. [Business Cards](https://github.com/CSC59939/LunchIn/wiki/Business-Cards)
 6. [Reviews](https://github.com/CSC59939/LunchIn/wiki/Review)
+7. [Zipcode Search](https://github.com/CSC59939/LunchIn/wiki/Zipcode-Search)
 
 ## Iterations and Releases
 1. [First Iteration](https://github.com/CSC59939/LunchIn/wiki/First-Iteration)
