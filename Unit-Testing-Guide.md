@@ -29,7 +29,8 @@ Our methods mostly contain asynchronous methods calling Firebase for data and au
   describe("the firebase when signing up", () => {
     // Use async to indicate that this test is testing asynchronous functions.
     it("successfully signs up", async (done) => {
-      // Create a spy to record all the actions related to the function (in this example it's Firebase's authentication functions) 
+      // Create a spy to record all the actions related to the function
+      // In this example it tests Firebase's authentication functions 
       const spy = jest.spyOn(firebase, 'auth');
       const SignupInstance = shallow(
         <Signup />
@@ -45,7 +46,8 @@ Our methods mostly contain asynchronous methods calling Firebase for data and au
       });
       // Use await to wait for the asynchronous function to finish executing.
       const valid = await instance.createUser();
-      // Since the spy records all the actions in firebase, it can detect if it has been called or not.
+      // Since the spy records all the actions in firebase, 
+      // it can detect if it has been called or not.
       expect(spy).toHaveBeenCalled();
       const hello = await firebase
         .database()
@@ -56,7 +58,8 @@ Our methods mostly contain asynchronous methods calling Firebase for data and au
         .on("value", function(snapshot) {
           expect(snapshot.exists());
         });
-      // Finally, remember to revert Firebase back to the original state and tell the test that it is done testing.
+      // Finally, remember to revert Firebase back to the original state
+      // and tell the test that it is done testing.
       spy.mockRestore();
       done();
     });
