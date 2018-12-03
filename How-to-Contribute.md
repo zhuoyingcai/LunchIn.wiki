@@ -31,17 +31,17 @@ When you finished your code, you can create a pull request. A code review will b
 
 ## Getting our Code to Work
 ### Prerequisites
-Make sure you clone the github repository to your UNIX based computer, and you have NodeJS along with the Node Package Manager (npm) installed. You will not be able to locally run this project on Windows. Use Mac OS or any Linux distribution of your choosing. You can download VirtualBox here: <https://www.virtualbox.org/wiki/Downloads> and create a virtual machine if you must. In the directory of the cloned repository, run:
+Make sure you clone the github repository to your computer and have NodeJS along with the Node Package Manager (npm) installed. In the directory of the cloned repository, run:
 ```
 npm i
 ``` 
 This will install all of the dependencies needed to make LunchIn work. To look at all of the tests created in the project, please refer to the "Creating Tests" section under "Our Workflow."
 
-Being apart of the team grants you access to the ".env" file. This file should be placed in the root directory of the cloned project in order to get all the API keys to work locally.
+Being apart of the team grants you access to the ".env" file. This file should be placed in the server and client directory of the cloned project in order to get all the API keys to work locally.
 
 ### Running the Application
 Once everything is installed, you can start LunchIn by running:
 ```
 npm run-script dev
 ```
-This should open a new tab on your default browser window with the LunchIn application loading onto it. You are now able to utilize the application locally on your machine. You could now see how the website works, or test your changes
+This should open a new tab on your default browser window with the LunchIn application loading onto it. You are now able to utilize the application locally on your machine. You could now see how the website works, or test your changes.
