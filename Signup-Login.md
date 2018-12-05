@@ -12,3 +12,4 @@ The users account is created after a successful sign up, and they will be automa
 
 ### Fixed Bugs:
 - Validate address before user can successfully sign up for an account. (Fixed by Joy)
+- Allow user to type in the text field for signing up and logging in when viewing the website on the mobile device. (Fixed by Gerry)
