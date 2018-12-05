@@ -17,3 +17,4 @@ A user can click on the change password section where they can change their pass
 - Fixed an issue where the current password and the new password has the same id label (Fixed by Gerry)
 - Fixed mirror text issue that "Address update successfully!" message shows up when user successfully change address instead of "Email update successfully!" (Fixed by Joy)
 - Validate address before user can successfully change it for an account. (Fixed by Joy)
+- Fixed firebase import from firebase library, not from Config file. (Fixed by Seng)
