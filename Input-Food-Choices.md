@@ -20,3 +20,4 @@ User can delete the food from the list by clicking the trash can button on the r
 ### Fixed Bugs: 
 - Could not delete the first letter entered in the "input food choices" box.
 - Limit the amount of input characters to a max length of 20. ( Fixed by Seng )
+- Prevent user from entering the same food. (Fixed by Zhuoying)
